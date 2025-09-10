@@ -119,7 +119,7 @@ def main():
             try:
                 # Display uploaded image
                 image = Image.open(image_to_process)
-                st.image(image, caption="Uploaded Image", use_column_width=True)
+                st.image(image, caption="Uploaded Image", use_container_width=True)
                 
                 # Analyze button
                 if st.button("🔍 Analyze Plant Health", type="primary"):
