@@ -1,0 +1,10 @@
+[server]
+headless = true
+address = "0.0.0.0"
+port = 5000
+
+[theme]
+primaryColor = "#6B8E23"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F8F8F0"
+textColor = "#2F4F2F"
